@@ -3,7 +3,7 @@
 
 ## Storytelling game
 
-De gebruiker voert input in. Vervolgens als alle input is ingevoerd, ontstaat er een leuk verhaaltje. Het verhaal krijg een andere draai afhankelijk van hoe de input is ingevoerd. 
+De gebruiker voert input in. Vervolgens als alle input is ingevoerd, ontstaat er een leuk verhaaltje. Het verhaal krijgt een andere draai afhankelijk van hoe de input is ingevoerd. 
 
 ## Hoe speel je het spel?
 <ol>
